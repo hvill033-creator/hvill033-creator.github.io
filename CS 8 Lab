@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset='UTF-8'>
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <link rel="shortcut icon" href="img/website2.ico">
+  <meta name="description" content="Resume details">
+  <meta name="author" content="862487007">
+
+  <title>Hector Villanueva - Marketing</title>
+
+  <!-- Bootstrap core CSS -->
+  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom fonts for this template -->
+  <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet">
+  <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet">
+
+  <!-- Custom styles for this template -->
+  <link href="css/resume.min.css" rel="stylesheet">
+
+</head>
+
+<body id="page-top">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
+    <a class="navbar-brand js-scroll-trigger" href="#page-top">
+      <span class="d-block d-lg-none">Hector Villanueva</span>
+      <span class="d-none d-lg-block">
+        <img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="img/hectorvillanueva.png" alt="Profile Picture">
+      </span>
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link js-scroll-trigger" href="#about">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link js-scroll-trigger" href="#experience">Experience</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link js-scroll-trigger" href="#education">Education</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link js-scroll-trigger" href="#portfolio">Portfolio</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+  </nav>
+
+  <div class="container-fluid p-0">
+
+    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="about">
+      <div class="w-100">
+        <h1 class="mb-3">Hector Villanueva
+        </h1>
+        <div class="subheading mb-5">Biology</div>
+        <p class="lead mb-4">I am a dedicated pre-medical student and a current second-year undergraduate at the University of California, Riverside, where I am pursuing a Bachelor of Science in Biology. My passion for the healthcare field took root early on; during high school, I actively sought out health-focused coursework that sparked my fascination with human biology and patient care. Today, I am deeply immersed in rigorous pre-med studies, driven by a commitment to translate complex scientific concepts into compassionate, real-world medical solutions. I approach my education with a continuous desire to learn, grow, and lay a comprehensive foundation for a future career in medicine.<br><br>
+
+        My perspective on life, learning, and community has been profoundly shaped by my upbringing in a military household. I spent my early childhood in Menifee, California, before my family relocated to Pearl Harbor, Hawaii. Navigating this transition, graduating from high school in Hawaii, and ultimately returning to Southern California for university taught me invaluable lessons in adaptability and resilience. Moving across the Pacific Ocean required me to continuously build new communities, embrace diverse cultures, and quickly adjust to new environments. I believe these experiences have uniquely prepared me for the medical field, where every patient brings a unique background and every day presents unpredictable challenges. Furthermore, growing up in a military family instilled in me a profound respect for service, discipline, and duty—values that guide my academic journey and professional aspirations.<br><br>
+
+        Beyond my academic and volunteer commitments, I am an avid outdoors enthusiast who finds balance through hiking. This passion was deeply nurtured by the lush, demanding trails of Hawaii and continues today as I explore the beautiful landscapes of Southern California. Hiking teaches me patience, endurance, and the importance of steady progress when climbing difficult peaks—qualities that perfectly mirror the journey through a rigorous pre-med curriculum. As I continue my studies at UC Riverside, I am actively seeking opportunities to expand my professional horizons through clinical experience, internships, and shadowing. I am excited to connect with healthcare professionals and peers, and I look forward to contributing a resilient, adaptable, and compassionate perspective to the medical community.
+        </p>
+        <div class="social-icons">
+          <a target="_blank" id="socialicon-1" href="www.linkedin.com/in/hector-villanueva-6ba98834b">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a target="_blank" id="socialicon-2" href="https://github.com/hvill033-creator">
+            <i class="fab fa-github"></i>
+          </a>
+          <a target="_blank" id="socialicon-3" href="https://www.instagram.com/hek_durrr/">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a target="_blank" id="socialicon-4" href="mailto:hvill033@ucr.edu">
+            <i class="fa fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <hr class="m-0">
+
+    <section class="resume-section p-3 p-lg-5 d-flex justify-content-center" id="experience">
+      <div class="w-100">
+        <h2 class="mb-5">Volunteer Experience</h2>
+
+        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5 experience">
+          <div class="resume-content">
+            <h3 class="mb-0">Vision Screening</h3>
+            <div class="subheading mb-3"><a target="_blank" href="https://yourcompany.com">UCR Leo's Club</a></div>
+            <p>
+              • Cleaned and organized donated glasses into storage containers<br> 
+              • Help patients get their eye prescription<br>
+              • Distribute and adjust glasses for patients<br>
+            </p>
+          </div>
+          <div class="resume-date text-md-right">
+            <span class="text-primary">September 2025 - Present</span>
+          </div>
+        </div>
+
+        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5 experience">
+          <div class="resume-content">
+            <h3 class="mb-0">American Red Cross Volunteering</h3>
+            <div class="subheading mb-3"><a target="_blank" href="https://wholefoods.com">UCR American Red Cross Club</a></div>
+            <p>
+              • Creating care packages for children hospitals<br>
+              • Street cleanups<br>
+              • Blood donation event advertising<br>
+            </p>
+          </div>
+          <div class="resume-date text-md-right">
+            <span class="text-primary">September 2025 - Present</span>
+          </div>
+        </div>
+
+
+        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5 experience">
+          <div class="resume-content">
+            <h3 class="mb-0">HOSA</h3>
+            <div class="subheading mb-3"><a target="_blank" href="https://ucr.edu">Honolulu, Hawaii</a></div>
+            <p>
+            • Studied family medicine<br>
+            • Presented in front of judges<br>
+          
+
+          </p>
+          </div>
+          <div class="resume-date text-md-right">
+            <span class="text-primary">August 2023 - January 2024</span>
+          </div>
+        </div>
+
+
+
+      </div>
+
+    </section>
+
+    <hr class="m-0">
+
+    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="education">
+      <div class="w-100">
+        <h2 class="mb-5">Education</h2>
+
+        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5 education">
+          <div class="resume-content">
+            <h3 class="mb-0">University of California, Riverside</h3>
+            <div class="subheading mb-3">Biology</div>
+          </div>
+          <div class="resume-date text-md-right">
+            <span class="text-primary">September 2024 - June 2028</span>
+          </div>
+        </div>
+
+        
+
+      </div>
+    </section>
+
+    <hr class="m-0">
+
+    <section class="resume-section p-1 p-lg-5 d-flex align-items-center" id="portfolio">
+      <div class="w-100">
+        <h2 class="mb-5">Portfolio</h1>
+        <center>
+            <img src="img/Pic 1.png" width="500px">
+            <img src="img/Pic 2.png" width="500px"><br>
+            <img src="img/Pic 3.png" width="500px">
+            <img src="img/Pic 4 (1).png" width="500px"><br>
+        </center>
+      </div>
+    </section>
+
+    <hr class="m-0">
+    <center>&copy; <script type="text/javascript">
+  document.write(new Date().getFullYear());
+  </script> Hector Villanueva</center><br>
+  </div>
+  <!-- Bootstrap core JavaScript -->
+  <script src="vendor/jquery/jquery.min.js"></script>
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Plugin JavaScript -->
+  <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
+
+  <!-- Custom scripts for this template -->
+  <script src="js/resume.min.js"></script>
+</body>
+</html>
